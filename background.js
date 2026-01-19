@@ -51,8 +51,8 @@ chrome.tabs.onUpdated.addListener((tabId, changeInfo, tab) => {
     fixedVideoIds.add(videoId);
 
     const newUrl = tab.url.replace(
-      "https://www.youtube.com",
-      "https://www.youtube.com."
+      "https://www.youtube.com/watch",
+      "https://www.youtube.com./watch"
     );
 
     chrome.tabs.update(tabId, { url: newUrl });
